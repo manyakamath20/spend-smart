@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <button id="themeToggle">🌙 Dark Mode</button>
+        <h1>Smart Expense Tracker</h1>
+
+        <div class="summary">
+            <h3>Balance: ₹ <span id="balance">0</span></h3>
+            <p>Income: ₹ <span id="income">0</span></p>
+            <p>Expense: ₹ <span id="expense">0</span></p>
+
+        </div>
+
+        <div class ="form">
+            <input type="text" id="description" placeholder="Enter description">
+            <input type="number" id="amount" placeholder="Enter amount">
+            <input type="date" id="date">
+            
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            
+            <select id="category">
+                <option value="Food">Food</option>
+                <option value="Travel">Travel</option>
+                <option value="Shopping">Shopping</option>
+                <option value="Bills">Bills</option>
+                <option value="Salary">Salary</option>
+                <option value="Other">Other</option>
+
+            </select>
+            <button id="addBtn">Add Transaction</button>
+        </div>
+        <select id="filter">
+            <option value="all">All</option>
+            <option value="income">Income</option>
+            <option value="expense">Expense</option>
+            <option value="Food">Food</option>
+            <option value="Travel">Travel</option>
+            <option value="Shopping">Shopping</option>
+            <option value="Bills">Bills</option>
+            <option value="Salary">Salary</option>
+            <option value="Other">Other</option>
+        </select>
+
+        <canvas id="expenseChart"></canvas>
+
+        <ul id="transactionList"></ul>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
